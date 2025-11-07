@@ -1,0 +1,104 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Element</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        h1{
+            font-size: 20px;
+        }
+
+
+        table tbody
+        {
+            background-color: antiquewhite;
+            text-align: center;
+        }
+        th{
+             background-color: antiquewhite;
+color: rgb(255, 0, 0);
+        }
+        tfoot td{
+            background-color: aquamarine;
+ text-align: center;
+        }
+        caption{
+            
+            color: rgb(243, 4, 4);
+        }
+    </style>
+</head>
+<body>
+    <h1 style="background-color: rgb(10, 247, 148);">student marks table</h1>
+    <table border="3" align="center">
+        <thead>
+            <caption >student mark report</caption>
+            <tr>
+                <th rowspan="2">SID</th>
+                <th rowspan="2">Name</th>
+                <th colspan="3">Marks</th>
+                <th rowspan="2">Total</th>
+                <th rowspan="2">Grade</th>
+
+                
+            </tr>
+            <tr>
+                
+                    <th>java</th>
+                 <th>python</th>
+                 <th>fullstack</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>anu</td>
+                <td>100</td>
+                <td>89</td>
+                <td>92</td>
+                <td>281</td>
+                <td>A</td>
+            </tr>
+             <tr>
+                <td>2</td>
+                <td>herald</td>
+                <td>100</td>
+                <td>90</td>
+                <td>93</td>
+                <td>283</td>
+                <td>A</td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>bhai</td>
+                <td>80</td>
+                <td>80</td>
+                <td>100</td>
+                <td>260</td>
+                <td>A</td>
+            </tr>
+             <tr>
+                <td>4</td>
+                <td>bhanu</td>
+                <td>100</td>
+                <td>89</td>
+                <td>92</td>
+                <td>281</td>
+                <td>A</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Average</td>
+                <td>275</td>
+                <td>-</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

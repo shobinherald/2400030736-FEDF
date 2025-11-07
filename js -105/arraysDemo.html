@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays Demo</title>
+</head>
+<body>
+    <h1>Arrays demo in js</h1>
+    <p id="demo"></p>
+     <script>
+        let fruits=['banana','mango','dragon','pineapple'];
+        document.getElementById("demo").innerHTML=fruits+"<br/>";
+        document.getElementById("demo").innerHTML="Array elements are:"+"<br/>";
+        for (let i=0;i<fruits.length;i++){
+            document.getElementById("demo").innerHTML+=fruits[i]+"<br/>";
+        }
+        fruits.push("kiwi");
+        document.getElementById("demo").innerHTML+=fruits+"<br/>";
+        document.getElementById("demo").innerHTML+="Array elements after adding:"+"<br/>";
+        for (let i=0;i<fruits.length;i++){
+            document.getElementById("demo").innerHTML+=fruits[i]+"<br/>";
+        }
+        fruits.pop();
+        document.getElementById("demo").innerHTML+=fruits+"<br/>";
+        document.getElementById("demo").innerHTML+="Array elements after deleting:"+"<br/>";
+        for (let i=0;i<fruits.length;i++){
+            document.getElementById("demo").innerHTML+=fruits[i]+"<br/>";
+        }
+         document.getElementById("demo").innerHTML+="Array elements using for-each with 'in' operator:"+"<br/>";
+         for(let i in fruits){
+             document.getElementById("demo").innerHTML+=fruits[i]+"<br/>";
+         }
+         document.getElementById("demo").innerHTML+="Array elements using for-each with 'of' operator:"+"<br/>";
+         for(let i of fruits){
+             document.getElementById("demo").innerHTML+=i+"<br/>";
+         }
+     </script>
+</body>
+</html>
